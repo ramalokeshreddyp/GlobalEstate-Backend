@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.egg-info/
+.env
+.git/
+.gitignore
+README.md
+tests/
+*.md
+.DS_Store
